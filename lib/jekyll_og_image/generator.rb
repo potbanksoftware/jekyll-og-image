@@ -112,8 +112,8 @@ class JekyllOgImage::Generator < Jekyll::Generator
   def add_image(canvas, image)
     canvas.image(image,
       gravity: :ne,
-      width: 150,
-      height: 150,
+      width: 300,
+      height: 300,
       radius: 50
     ) { |_canvas, _text| { x: 80, y: 100 } }
   end
@@ -121,7 +121,7 @@ class JekyllOgImage::Generator < Jekyll::Generator
   def add_header(canvas, item, config)
     title = item.data["title"] || "Untitled"
     canvas.text(title,
-      width: config.image ? 870 : 1040,
+      width: config.image ? 750 : 1040,
       color: config.header.color,
       dpi: 400,
       font: config.header.font_family
